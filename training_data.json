@@ -1,0 +1,124 @@
+{
+  "intent_examples": {
+    "unknown": [
+      "hello",
+      "hello",
+      "hi",
+      "hi",
+      "1+1",
+      "total transcations for  s1lk",
+      "the average salary",
+      "taxes in kazakhstan",
+      "top 5 merchants",
+      "транзакций в казахстане",
+      "зарплата"
+    ],
+    "revenue": [
+      "revenue for october 2024",
+      "revenue for october 2024",
+      "revenue for october 2024",
+      "revenue in newyork in 2024",
+      "revenue for october 2024",
+      "total revenue",
+      "revenue for october",
+      "revenue for september",
+      "revenue for  2022",
+      "revenue for  november"
+    ],
+    "total_transactions": [
+      "total transactions in kazakhstan",
+      "total transactions",
+      "total transaction",
+      "total transaction",
+      "total revenue",
+      "total transaction",
+      "top 10 countries by revenue",
+      "top 10 countries by revenue",
+      "top 10 countries by revenue",
+      "total transaction"
+    ],
+    "general_question": [
+      "hi",
+      "hi",
+      "что такое roi",
+      "hi",
+      "hi",
+      "1+1",
+      "total transaction",
+      "hi",
+      "hi",
+      "hi",
+      "hi",
+      "1+1",
+      "revenue for october 2024"
+    ],
+    "decline_rate": [
+      "decline rate",
+      "decline rate",
+      "total transactions",
+      "total transaction",
+      "total transactions",
+      "transaction in usd"
+    ],
+    "top_merchants_by_revenue": [
+      "top 5 merchants by revenue in kz last year"
+    ],
+    "by_time": [
+      "total transcations for  s1lk pay in q1 2024"
+    ],
+    "top_countries": [
+      "op 10 countries by revenue",
+      "top 10 countries by revenue",
+      "monthly revenue comparison",
+      "top 5 merchants",
+      "revenue for october",
+      "revenue for october 2024",
+      "top 5 merchants by revenue in kazakhstan",
+      "top 5 merchants by revenue in kazakhstan last year",
+      "monthly revenue comparison",
+      "top 10 countries by revenue",
+      "top 10 merchants"
+    ],
+    "transactions_by_merchant": [
+      "merchant statistics for kazakhstan",
+      "transactions in rub",
+      "total transactions",
+      "total transactions",
+      "total transactions",
+      "total transactions",
+      "total transactions",
+      "total transactions"
+    ],
+    "daily_statistics": [
+      "daily statistics for last 30 days"
+    ],
+    "average_transaction": [
+      "average transaction amount in october"
+    ],
+    "transaction_status": [
+      "transaction status breakdown"
+    ],
+    "transactions_by_currency": [
+      "transactions in usd"
+    ]
+  },
+  "statistics": {
+    "total_queries": 75,
+    "success_rate": 100.0,
+    "intent_distribution": {
+      "unknown": 11,
+      "revenue": 10,
+      "total_transactions": 10,
+      "general_question": 13,
+      "decline_rate": 6,
+      "top_merchants_by_revenue": 1,
+      "by_time": 1,
+      "top_countries": 11,
+      "transactions_by_merchant": 8,
+      "daily_statistics": 1,
+      "average_transaction": 1,
+      "transaction_status": 1,
+      "transactions_by_currency": 1
+    }
+  }
+}
